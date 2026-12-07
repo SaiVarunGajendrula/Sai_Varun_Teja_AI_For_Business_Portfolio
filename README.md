@@ -1,9 +1,24 @@
 
-# Applied AI Solutions for Business and Technology
+![Applied AI Solutions for Business and Technology — Sai Varun Teja Gajendrula — Southwest Baptist University — CIS 5523](banner.png)
 
-**Sai Varun Teja Gajendrula**<br>
-Southwest Baptist University<br>
-CIS 5523<br>
+`Python` · `Scikit-learn` · `Keras` · `TensorFlow` · `Google Colab`
+
+## About this portfolio
+
+Exploring machine learning and its applications in business, agriculture, GIS and environmental technology.
+
+---
+
+## Featured Projects
+
+| Decision Trees | Artificial Neural Networks |
+|:---:|:---:|
+| ![Decision Tree illustration](decision-tree.png) | ![Neural Network illustration](neural-network.png) |
+| Classification and model tuning | Deep learning with Keras |
+
+### Natural Language Processing
+
+Text preprocessing, analysis and classification.
 
 ---
 
@@ -15,25 +30,27 @@ Through these assignments, I developed skills in Python programming, data prepro
 
 The decision tree and artificial neural network projects were particularly valuable because they helped me understand model optimization, overfitting, and the importance of evaluating model performance.
 
-With my academic background in Plant and Soil Science and professional experience in GIS, I can see how these machine learning techniques can be applied to precision agriculture, crop monitoring, greenhouse automation, and environmental data analysis. This course has provided me with a strong foundation for applying artificial intelligence to real-world challenges in my field.
+With my academic background in Plant and Soil Science and professional experience in GIS, I can see how these machine learning techniques can be applied to precision agriculture, crop monitoring, greenhouse automation, and environmental data analysis. This course has provided me with a foundation for applying artificial intelligence to real-world challenges in my field.
 
 ---
 
 ## AI Statement
 
-Throughout this course, I used generative AI tools, including ChatGPT, to assist with understanding machine learning concepts, explaining Python code, troubleshooting errors, interpreting model outputs, and organizing my assignments. AI assistance helped me identify programming mistakes and better understand the reasoning behind different machine learning techniques. I recognize the importance of reviewing AI-generated suggestions, verifying results, and using artificial intelligence responsibly as a learning resource.
+Throughout this course, I used generative AI tools, including ChatGPT, to assist with understanding machine learning concepts, explaining and developing Python code, troubleshooting errors, interpreting model outputs, and organizing my assignments. AI assistance also helped me prepare and design this portfolio. I recognize the importance of reviewing AI-generated suggestions, verifying results, and using artificial intelligence responsibly as a learning resource.
 
 ---
 
 ## Projects Completed in This Course
 
-**Project 1 – Chapter 1:** Machine Learning Review<br>
-**Project 2 – Chapter 3:** Classification<br>
-**Project 3 – Chapter 5:** Support Vector Machines<br>
-**Project 4 – Chapter 6:** Decision Trees<br>
-**Project 5 – Chapter 8:** Dimensionality Reduction<br>
-**Project 6 – Chapter 10:** Artificial Neural Networks<br>
-**Project 7 – Chapter 16:** Natural Language Processing<br>
+| Project | Chapter | Topic | Format |
+|:---:|:---:|---|---|
+| 01 | 1 | Machine Learning Review | Word |
+| 02 | 3 | Classification | Colab |
+| 03 | 5 | Support Vector Machines | Colab |
+| 04 | 6 | Decision Trees | Colab |
+| 05 | 8 | Dimensionality Reduction | Colab |
+| 06 | 10 | Artificial Neural Networks | Colab |
+| 07 | 16 | Natural Language Processing | Colab |
 
 ---
 
@@ -42,6 +59,7 @@ Throughout this course, I used generative AI tools, including ChatGPT, to assist
 - Python Programming
 - Data Preprocessing
 - Machine Learning Classification
+- Model Training
 - Hyperparameter Tuning
 - Model Evaluation
 - Data Visualization
@@ -54,4 +72,6 @@ Throughout this course, I used generative AI tools, including ChatGPT, to assist
 
 ## Link to the Project Notebooks
 
-[View All Seven Projects on Google Drive](https://drive.google.com/drive/folders/1erCoq0JOg8lkoxBIgRIQQKdx5HWG-g5x?usp=drive_link)
+[📂 View All Seven Projects on Google Drive](https://drive.google.com/drive/folders/1erCoq0JOg8lkoxBIgRIQQKdx5HWG-g5x?usp=drive_link)
+
+---
