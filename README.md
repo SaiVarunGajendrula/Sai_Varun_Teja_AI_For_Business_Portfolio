@@ -44,7 +44,7 @@ Throughout this course, I used generative AI tools, including ChatGPT, to assist
 
 | Project | Chapter | Topic | Format |
 |:---:|:---:|---|---|
-| 01 | 1 | Machine Learning Review | Word |
+| 01 | 1 | Machine Learning Review | PDF |
 | 02 | 3 | Classification | Colab |
 | 03 | 5 | Support Vector Machines | Colab |
 | 04 | 6 | Decision Trees | Colab |
